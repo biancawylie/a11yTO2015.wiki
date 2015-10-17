@@ -8,6 +8,7 @@
  - [GTFS file format documentation](https://developers.google.com/transit/gtfs/reference)
 * [Traffic signals tabular](http://www1.toronto.ca/wps/portal/contentonly?vgnextoid=965b868b5535b210VgnVCM1000003dd60f89RCRD&vgnextchannel=7807e03bb8d1e310VgnVCM10000071d60f89RCRD) - Locations of all crosswalk signals across toronto, including those with sound
 * [Sidewalk inventory](http://www1.toronto.ca/wps/portal/contentonly?vgnextoid=3cdcfb292f426410VgnVCM10000071d60f89RCRD&vgnextchannel=7807e03bb8d1e310VgnVCM10000071d60f89RCRD)
+ - [Signals with APS](http://app.toronto.ca/opendata/cart/traffic_signals_with_aps.xml?v=1.0)
 
 ###ACCESSIBLE VENUE PROJECT
 
