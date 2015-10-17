@@ -1,4 +1,4 @@
-Welcome to the a11yTO 2015 hackathon wiki!
+#Welcome to the a11yTO 2015 hackathon wiki!
 
 ##Hacking challenges
 
