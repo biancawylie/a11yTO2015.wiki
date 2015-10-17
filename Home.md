@@ -1,5 +1,6 @@
 Welcome to the a11yTO2015 wiki!
 
+ACCESSIBLE VENUE PROJECT
 https://bitsofstring.wordpress.com/toronto-accessible-venues-list/
 
 AXSMap and www.planat.com 
